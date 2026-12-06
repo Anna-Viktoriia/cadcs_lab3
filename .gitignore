@@ -1,0 +1,5 @@
+sim/*.vvp
+sim/*.vcd
+syn/*.json
+syn/*.asc
+syn/*.log
